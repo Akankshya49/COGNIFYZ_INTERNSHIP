@@ -1,0 +1,102 @@
+/* 🌐 Global */
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8f9fa);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 🔝 Navbar */
+.navbar {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 🧠 Heading */
+h1 {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* 🔘 Button Styling */
+.btn-primary {
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* 📦 Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-weight: 600;
+    color: #34495e;
+}
+
+.card-text {
+    color: #555;
+}
+
+/* 📝 Form Container */
+.card form {
+    margin-top: 10px;
+}
+
+/* 🧾 Input Fields */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 5px rgba(79, 172, 254, 0.5);
+}
+
+/* ❌ Error Text */
+.text-danger {
+    font-size: 13px;
+}
+
+/* ✅ Success State */
+.success {
+    border: 1px solid green !important;
+}
+
+/* ❌ Error State */
+.input-error {
+    border: 1px solid red !important;
+}
+
+/* 📱 Responsive Tweaks */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

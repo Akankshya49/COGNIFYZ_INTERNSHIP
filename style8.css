@@ -1,0 +1,108 @@
+/* 🌐 Global */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8f9fa);
+    padding: 20px;
+}
+
+body h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* 🔘 Button */
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* 📦 Cards */
+#posts {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#posts .card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#posts .card:hover {
+    transform: translateY(-5px);
+}
+
+#posts .card h3 {
+    color: #2c3e50;
+}
+
+#posts .card p {
+    color: #555;
+}
+
+/* 📝 Form */
+.form-container {
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container form input {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.form-container form input:focus {
+    border-color: #4facfe;
+    outline: none;
+}
+
+.form-container form small {
+    color: red;
+    font-size: 12px;
+}
+
+.form-container form button {
+    margin-top: 10px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+    #posts {
+        flex-direction: column;
+        align-items: center;
+    }
+}
